@@ -1,0 +1,17 @@
+.env
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+*.db
+*.db-wal
+*.db-shm
+data/
+.superpowers/
+
+# Local planning notes and Claude Code instructions (not published)
+CLAUDE.md
+PLAN.md
+docs/superpowers/
+tests/

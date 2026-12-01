@@ -1,0 +1,13 @@
+.git
+.venv
+.env
+.pytest_cache
+.ruff_cache
+.superpowers
+__pycache__
+*.db
+*.db-wal
+*.db-shm
+data
+docs
+tests
