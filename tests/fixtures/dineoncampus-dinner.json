@@ -1,0 +1,800 @@
+{
+  "id": "1",
+  "locationId": "000000000000000000000000",
+  "date": "2026-11-30",
+  "period": {
+    "id": "6b0e1c27d2d5f55773013ba2",
+    "name": "Dinner",
+    "categories": [
+      {
+        "name": "Sweet Shoppe",
+        "items": [
+          {
+            "id": "x",
+            "name": "Oatmeal Raisin Cookies",
+            "mrn": 1,
+            "portion": "3 ounce",
+            "qty": null,
+            "calories": "320",
+            "nutrients": [
+              {
+                "id": null,
+                "name": "Calories",
+                "value": "320",
+                "uom": "kcal",
+                "valueNumeric": "320"
+              },
+              {
+                "id": null,
+                "name": "Protein (g)",
+                "value": "7",
+                "uom": "g",
+                "valueNumeric": "7"
+              },
+              {
+                "id": null,
+                "name": "Total Carbohydrates (g)",
+                "value": "50",
+                "uom": "g",
+                "valueNumeric": "50"
+              },
+              {
+                "id": null,
+                "name": "Sugar (g)",
+                "value": "2",
+                "uom": "g",
+                "valueNumeric": "2"
+              },
+              {
+                "id": null,
+                "name": "Total Fat (g)",
+                "value": "11",
+                "uom": "g",
+                "valueNumeric": "11"
+              },
+              {
+                "id": null,
+                "name": "Saturated Fat (g)",
+                "value": "5",
+                "uom": "g",
+                "valueNumeric": "5"
+              },
+              {
+                "id": null,
+                "name": "Cholesterol (mg)",
+                "value": "0",
+                "uom": "mg",
+                "valueNumeric": "0"
+              },
+              {
+                "id": null,
+                "name": "Dietary Fiber (g)",
+                "value": "4",
+                "uom": "g",
+                "valueNumeric": "4"
+              },
+              {
+                "id": null,
+                "name": "Sodium (mg)",
+                "value": "160",
+                "uom": "mg",
+                "valueNumeric": "160"
+              },
+              {
+                "id": null,
+                "name": "Potassium (mg)",
+                "value": "300",
+                "uom": "mg",
+                "valueNumeric": "300"
+              },
+              {
+                "id": null,
+                "name": "Calcium (mg)",
+                "value": "50",
+                "uom": "mg",
+                "valueNumeric": "50"
+              },
+              {
+                "id": null,
+                "name": "Iron (mg)",
+                "value": "1.9",
+                "uom": "mg",
+                "valueNumeric": "1.9"
+              },
+              {
+                "id": null,
+                "name": "Vitamin D (IU)",
+                "value": "5",
+                "uom": "IU",
+                "valueNumeric": "5"
+              },
+              {
+                "id": null,
+                "name": "Vitamin C (mg)",
+                "value": "0",
+                "uom": "mg",
+                "valueNumeric": "0"
+              }
+            ],
+            "filters": []
+          },
+          {
+            "id": "x",
+            "name": "Vanilla Ice Cream",
+            "mrn": 1,
+            "portion": "1/2 cup",
+            "qty": null,
+            "calories": "110",
+            "nutrients": [
+              {
+                "id": null,
+                "name": "Calories",
+                "value": "110",
+                "uom": "kcal",
+                "valueNumeric": "110"
+              },
+              {
+                "id": null,
+                "name": "Protein (g)",
+                "value": "2",
+                "uom": "g",
+                "valueNumeric": "2"
+              },
+              {
+                "id": null,
+                "name": "Total Carbohydrates (g)",
+                "value": "13",
+                "uom": "g",
+                "valueNumeric": "13"
+              },
+              {
+                "id": null,
+                "name": "Sugar (g)",
+                "value": "2",
+                "uom": "g",
+                "valueNumeric": "2"
+              },
+              {
+                "id": null,
+                "name": "Total Fat (g)",
+                "value": "6",
+                "uom": "g",
+                "valueNumeric": "6"
+              },
+              {
+                "id": null,
+                "name": "Saturated Fat (g)",
+                "value": "4",
+                "uom": "g",
+                "valueNumeric": "4"
+              },
+              {
+                "id": null,
+                "name": "Cholesterol (mg)",
+                "value": "0",
+                "uom": "mg",
+                "valueNumeric": "0"
+              },
+              {
+                "id": null,
+                "name": "Dietary Fiber (g)",
+                "value": "0",
+                "uom": "g",
+                "valueNumeric": "0"
+              },
+              {
+                "id": null,
+                "name": "Sodium (mg)",
+                "value": "35",
+                "uom": "mg",
+                "valueNumeric": "35"
+              },
+              {
+                "id": null,
+                "name": "Potassium (mg)",
+                "value": "-",
+                "uom": "mg",
+                "valueNumeric": "-"
+              },
+              {
+                "id": null,
+                "name": "Calcium (mg)",
+                "value": "70",
+                "uom": "mg",
+                "valueNumeric": "70"
+              },
+              {
+                "id": null,
+                "name": "Iron (mg)",
+                "value": "0",
+                "uom": "mg",
+                "valueNumeric": "0"
+              },
+              {
+                "id": null,
+                "name": "Vitamin D (IU)",
+                "value": "-",
+                "uom": "IU",
+                "valueNumeric": "-"
+              },
+              {
+                "id": null,
+                "name": "Vitamin C (mg)",
+                "value": "0",
+                "uom": "mg",
+                "valueNumeric": "0"
+              }
+            ],
+            "filters": []
+          }
+        ]
+      },
+      {
+        "name": "Homestyle",
+        "items": [
+          {
+            "id": "x",
+            "name": "Beef Enchilada",
+            "mrn": 1,
+            "portion": "2 each",
+            "qty": null,
+            "calories": "860",
+            "nutrients": [
+              {
+                "id": null,
+                "name": "Calories",
+                "value": "860",
+                "uom": "kcal",
+                "valueNumeric": "860"
+              },
+              {
+                "id": null,
+                "name": "Protein (g)",
+                "value": "76",
+                "uom": "g",
+                "valueNumeric": "76"
+              },
+              {
+                "id": null,
+                "name": "Total Carbohydrates (g)",
+                "value": "43",
+                "uom": "g",
+                "valueNumeric": "43"
+              },
+              {
+                "id": null,
+                "name": "Sugar (g)",
+                "value": "2",
+                "uom": "g",
+                "valueNumeric": "2"
+              },
+              {
+                "id": null,
+                "name": "Total Fat (g)",
+                "value": "41",
+                "uom": "g",
+                "valueNumeric": "41"
+              },
+              {
+                "id": null,
+                "name": "Saturated Fat (g)",
+                "value": "18",
+                "uom": "g",
+                "valueNumeric": "18"
+              },
+              {
+                "id": null,
+                "name": "Cholesterol (mg)",
+                "value": "0",
+                "uom": "mg",
+                "valueNumeric": "0"
+              },
+              {
+                "id": null,
+                "name": "Dietary Fiber (g)",
+                "value": "6",
+                "uom": "g",
+                "valueNumeric": "6"
+              },
+              {
+                "id": null,
+                "name": "Sodium (mg)",
+                "value": "1410",
+                "uom": "mg",
+                "valueNumeric": "1410"
+              },
+              {
+                "id": null,
+                "name": "Potassium (mg)",
+                "value": "1020+",
+                "uom": "mg",
+                "valueNumeric": "1020+"
+              },
+              {
+                "id": null,
+                "name": "Calcium (mg)",
+                "value": "470",
+                "uom": "mg",
+                "valueNumeric": "470"
+              },
+              {
+                "id": null,
+                "name": "Iron (mg)",
+                "value": "9.2",
+                "uom": "mg",
+                "valueNumeric": "9.2"
+              },
+              {
+                "id": null,
+                "name": "Vitamin D (IU)",
+                "value": "20+",
+                "uom": "IU",
+                "valueNumeric": "20+"
+              },
+              {
+                "id": null,
+                "name": "Vitamin C (mg)",
+                "value": "0",
+                "uom": "mg",
+                "valueNumeric": "0"
+              }
+            ],
+            "filters": []
+          },
+          {
+            "id": "x",
+            "name": "Steamed Carrots",
+            "mrn": 1,
+            "portion": "1/2 cup",
+            "qty": null,
+            "calories": "35",
+            "nutrients": [
+              {
+                "id": null,
+                "name": "Calories",
+                "value": "35",
+                "uom": "kcal",
+                "valueNumeric": "35"
+              },
+              {
+                "id": null,
+                "name": "Protein (g)",
+                "value": "1",
+                "uom": "g",
+                "valueNumeric": "1"
+              },
+              {
+                "id": null,
+                "name": "Total Carbohydrates (g)",
+                "value": "9",
+                "uom": "g",
+                "valueNumeric": "9"
+              },
+              {
+                "id": null,
+                "name": "Sugar (g)",
+                "value": "2",
+                "uom": "g",
+                "valueNumeric": "2"
+              },
+              {
+                "id": null,
+                "name": "Total Fat (g)",
+                "value": "0",
+                "uom": "g",
+                "valueNumeric": "0"
+              },
+              {
+                "id": null,
+                "name": "Saturated Fat (g)",
+                "value": "0",
+                "uom": "g",
+                "valueNumeric": "0"
+              },
+              {
+                "id": null,
+                "name": "Cholesterol (mg)",
+                "value": "0",
+                "uom": "mg",
+                "valueNumeric": "0"
+              },
+              {
+                "id": null,
+                "name": "Dietary Fiber (g)",
+                "value": "3",
+                "uom": "g",
+                "valueNumeric": "3"
+              },
+              {
+                "id": null,
+                "name": "Sodium (mg)",
+                "value": "65",
+                "uom": "mg",
+                "valueNumeric": "65"
+              },
+              {
+                "id": null,
+                "name": "Potassium (mg)",
+                "value": "290",
+                "uom": "mg",
+                "valueNumeric": "290"
+              },
+              {
+                "id": null,
+                "name": "Calcium (mg)",
+                "value": "30",
+                "uom": "mg",
+                "valueNumeric": "30"
+              },
+              {
+                "id": null,
+                "name": "Iron (mg)",
+                "value": "0.3",
+                "uom": "mg",
+                "valueNumeric": "0.3"
+              },
+              {
+                "id": null,
+                "name": "Vitamin D (IU)",
+                "value": "0",
+                "uom": "IU",
+                "valueNumeric": "0"
+              },
+              {
+                "id": null,
+                "name": "Vitamin C (mg)",
+                "value": "0",
+                "uom": "mg",
+                "valueNumeric": "0"
+              }
+            ],
+            "filters": []
+          }
+        ]
+      },
+      {
+        "name": "Innovation",
+        "items": [
+          {
+            "id": "x",
+            "name": " Diced Onions",
+            "mrn": 1,
+            "portion": "1/4 cup",
+            "qty": null,
+            "calories": "15",
+            "nutrients": [
+              {
+                "id": null,
+                "name": "Calories",
+                "value": "15",
+                "uom": "kcal",
+                "valueNumeric": "15"
+              },
+              {
+                "id": null,
+                "name": "Protein (g)",
+                "value": "0",
+                "uom": "g",
+                "valueNumeric": "0"
+              },
+              {
+                "id": null,
+                "name": "Total Carbohydrates (g)",
+                "value": "4",
+                "uom": "g",
+                "valueNumeric": "4"
+              },
+              {
+                "id": null,
+                "name": "Sugar (g)",
+                "value": "2",
+                "uom": "g",
+                "valueNumeric": "2"
+              },
+              {
+                "id": null,
+                "name": "Total Fat (g)",
+                "value": "0",
+                "uom": "g",
+                "valueNumeric": "0"
+              },
+              {
+                "id": null,
+                "name": "Saturated Fat (g)",
+                "value": "0",
+                "uom": "g",
+                "valueNumeric": "0"
+              },
+              {
+                "id": null,
+                "name": "Cholesterol (mg)",
+                "value": "0",
+                "uom": "mg",
+                "valueNumeric": "0"
+              },
+              {
+                "id": null,
+                "name": "Dietary Fiber (g)",
+                "value": "1",
+                "uom": "g",
+                "valueNumeric": "1"
+              },
+              {
+                "id": null,
+                "name": "Sodium (mg)",
+                "value": "0",
+                "uom": "mg",
+                "valueNumeric": "0"
+              },
+              {
+                "id": null,
+                "name": "Potassium (mg)",
+                "value": "60",
+                "uom": "mg",
+                "valueNumeric": "60"
+              },
+              {
+                "id": null,
+                "name": "Calcium (mg)",
+                "value": "10",
+                "uom": "mg",
+                "valueNumeric": "10"
+              },
+              {
+                "id": null,
+                "name": "Iron (mg)",
+                "value": "0.1",
+                "uom": "mg",
+                "valueNumeric": "0.1"
+              },
+              {
+                "id": null,
+                "name": "Vitamin D (IU)",
+                "value": "0",
+                "uom": "IU",
+                "valueNumeric": "0"
+              },
+              {
+                "id": null,
+                "name": "Vitamin C (mg)",
+                "value": "0",
+                "uom": "mg",
+                "valueNumeric": "0"
+              }
+            ],
+            "filters": []
+          }
+        ]
+      },
+      {
+        "name": "Delicious Without",
+        "items": [
+          {
+            "id": "x",
+            "name": "Barbeque Bowl",
+            "mrn": 1,
+            "portion": "1 plate",
+            "qty": null,
+            "calories": "0",
+            "nutrients": [
+              {
+                "id": null,
+                "name": "Calories",
+                "value": "0",
+                "uom": "kcal",
+                "valueNumeric": "0"
+              },
+              {
+                "id": null,
+                "name": "Protein (g)",
+                "value": "0",
+                "uom": "g",
+                "valueNumeric": "0"
+              },
+              {
+                "id": null,
+                "name": "Total Carbohydrates (g)",
+                "value": "0",
+                "uom": "g",
+                "valueNumeric": "0"
+              },
+              {
+                "id": null,
+                "name": "Sugar (g)",
+                "value": "2",
+                "uom": "g",
+                "valueNumeric": "2"
+              },
+              {
+                "id": null,
+                "name": "Total Fat (g)",
+                "value": "0",
+                "uom": "g",
+                "valueNumeric": "0"
+              },
+              {
+                "id": null,
+                "name": "Saturated Fat (g)",
+                "value": "0",
+                "uom": "g",
+                "valueNumeric": "0"
+              },
+              {
+                "id": null,
+                "name": "Cholesterol (mg)",
+                "value": "0",
+                "uom": "mg",
+                "valueNumeric": "0"
+              },
+              {
+                "id": null,
+                "name": "Dietary Fiber (g)",
+                "value": "0",
+                "uom": "g",
+                "valueNumeric": "0"
+              },
+              {
+                "id": null,
+                "name": "Sodium (mg)",
+                "value": "0",
+                "uom": "mg",
+                "valueNumeric": "0"
+              },
+              {
+                "id": null,
+                "name": "Potassium (mg)",
+                "value": "0",
+                "uom": "mg",
+                "valueNumeric": "0"
+              },
+              {
+                "id": null,
+                "name": "Calcium (mg)",
+                "value": "0",
+                "uom": "mg",
+                "valueNumeric": "0"
+              },
+              {
+                "id": null,
+                "name": "Iron (mg)",
+                "value": "0",
+                "uom": "mg",
+                "valueNumeric": "0"
+              },
+              {
+                "id": null,
+                "name": "Vitamin D (IU)",
+                "value": "0",
+                "uom": "IU",
+                "valueNumeric": "0"
+              },
+              {
+                "id": null,
+                "name": "Vitamin C (mg)",
+                "value": "0",
+                "uom": "mg",
+                "valueNumeric": "0"
+              }
+            ],
+            "filters": []
+          }
+        ]
+      },
+      {
+        "name": "Grill",
+        "items": [
+          {
+            "id": "x",
+            "name": "Grilled Chicken",
+            "mrn": 1,
+            "portion": "1 each",
+            "qty": null,
+            "calories": "150",
+            "nutrients": [
+              {
+                "id": null,
+                "name": "Calories",
+                "value": "150",
+                "uom": "kcal",
+                "valueNumeric": "150"
+              },
+              {
+                "id": null,
+                "name": "Protein (g)",
+                "value": "23",
+                "uom": "g",
+                "valueNumeric": "23"
+              },
+              {
+                "id": null,
+                "name": "Total Carbohydrates (g)",
+                "value": "0",
+                "uom": "g",
+                "valueNumeric": "0"
+              },
+              {
+                "id": null,
+                "name": "Sugar (g)",
+                "value": "2",
+                "uom": "g",
+                "valueNumeric": "2"
+              },
+              {
+                "id": null,
+                "name": "Total Fat (g)",
+                "value": "7",
+                "uom": "g",
+                "valueNumeric": "7"
+              },
+              {
+                "id": null,
+                "name": "Saturated Fat (g)",
+                "value": "1.5",
+                "uom": "g",
+                "valueNumeric": "1.5"
+              },
+              {
+                "id": null,
+                "name": "Cholesterol (mg)",
+                "value": "0",
+                "uom": "mg",
+                "valueNumeric": "0"
+              },
+              {
+                "id": null,
+                "name": "Dietary Fiber (g)",
+                "value": "0",
+                "uom": "g",
+                "valueNumeric": "0"
+              },
+              {
+                "id": null,
+                "name": "Sodium (mg)",
+                "value": "390",
+                "uom": "mg",
+                "valueNumeric": "390"
+              },
+              {
+                "id": null,
+                "name": "Potassium (mg)",
+                "value": "260",
+                "uom": "mg",
+                "valueNumeric": "260"
+              },
+              {
+                "id": null,
+                "name": "Calcium (mg)",
+                "value": "10",
+                "uom": "mg",
+                "valueNumeric": "10"
+              },
+              {
+                "id": null,
+                "name": "Iron (mg)",
+                "value": "0.4",
+                "uom": "mg",
+                "valueNumeric": "0.4"
+              },
+              {
+                "id": null,
+                "name": "Vitamin D (IU)",
+                "value": "0",
+                "uom": "IU",
+                "valueNumeric": "0"
+              },
+              {
+                "id": null,
+                "name": "Vitamin C (mg)",
+                "value": "0",
+                "uom": "mg",
+                "valueNumeric": "0"
+              }
+            ],
+            "filters": []
+          }
+        ]
+      }
+    ]
+  },
+  "closedOnDate": false
+}
